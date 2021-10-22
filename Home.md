@@ -11,8 +11,8 @@ Data from a variety of assays for genomic folding and interactions, including RN
 
 [Elphege 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5538188/)
 
-[Rao 2017] (https://pubmed.ncbi.nlm.nih.gov/28985562/)
+[Rao 2017](https://pubmed.ncbi.nlm.nih.gov/28985562/)
 
-[Liu 2021] (https://www.nature.com/articles/s41588-020-00744-4)
+[Liu 2021](https://www.nature.com/articles/s41588-020-00744-4)
 
 ### Daily Entries
