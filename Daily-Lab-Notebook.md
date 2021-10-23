@@ -1,6 +1,6 @@
 # September 2021
 
-### TODO: Transfer notes from Sept. Most notes were re: Orienting with CARC, reading material relevant to 3D genome folding and experimental methods, and getting familiar with software/packages useful for analysis.
+TODO: Transfer notes from Sept. Most notes were re: Orienting with CARC, reading material relevant to 3D genome folding and experimental methods, and getting familiar with software/packages useful for analysis.
 
 ## CARC Resources/Notes
 
