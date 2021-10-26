@@ -36,6 +36,15 @@ Geoff Suggested the following:
 > The left part of (c) just looks like an average over all rows in that above matrix that are downregulated. 
 > For the right part of (c) we'd need to look up which set of motifs they were using. 
 
+### Paper/Resources
+
+[CTCF as a multifunctional protein in genome regulation and gene expression](https://www.nature.com/articles/emm201533) 
+* Describes different functions of CTCF, might be useful to reference to see how these different transcriptional regulation functions display in the data
+* Knowing where CTCF binds vs the impact it has on transcription when binding there (or, binding that has unknown impact on gene regulation and vice-versa) will help when trying to track down new trends
+
+[Collection: The 3D genome](https://www.nature.com/collections/rsxlmsyslk)
+* A bunch of relevant papers here
+* Looking at this one for inspiration: [Long-range enhancer–promoter contacts in gene expression control](https://www.nature.com/articles/s41576-019-0128-0)
 
 ## 10.25.2021
 
