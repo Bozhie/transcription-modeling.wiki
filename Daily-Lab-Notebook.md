@@ -9,7 +9,7 @@ TODO: Transfer notes from Sept. Most notes were re: Orienting with CARC, reading
 transfer node: user@hpc-transfer1.usc.edu
 
 
-# October 2021
+# [[October 2021]]
 
 ## 10.21.2021
 
