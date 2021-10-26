@@ -60,12 +60,12 @@ Geoff Suggested the following:
 ### Recreating Fig 6b (still)
 
 **Notes/Questions:**
-- How do I choose number of bins for stackup? 
+* How do I choose number of bins for stackup? 
 `BBIFile.stackup(chroms, starts, ends, [bins [, missing [, oob, [, summary]]]]) -> 2D numpy array`
---> My understanding: stackup searches the BBIFile, and collects the values from the rows of the BBIFile that fit between the regions specified by `chroms, starts, ends`. So, if I do not specify number of bins, bins=length of [chroms,starts,ends] ?
---> Would I want these bins to be different for any reason?
---> from README: "Summary querying is supported by specifying the number of bins for coarsening. The summary statistic can be one of: 'mean', 'min', 'max', 'cov', 'std', 'or 'sum'. (default = 'mean')"
---> Maybe should choose 'sum', so summarize all signals from CTCF that fall within the regions of 
+** --> My understanding: stackup searches the BBIFile, and collects the values from the rows of the BBIFile that fit between the regions specified by `chroms, starts, ends`. So, if I do not specify number of bins, bins=length of [chroms,starts,ends] ?
+** --> Would I want these bins to be different for any reason?
+** --> from README: "Summary querying is supported by specifying the number of bins for coarsening. The summary statistic can be one of: 'mean', 'min', 'max', 'cov', 'std', 'or 'sum'. (default = 'mean')"
+** --> Maybe should choose 'sum', so summarize all signals from CTCF that fall within the regions of 
 
 **Issues**
 * Trying to run BBIFile.stackup appears to crash the jupyter kernel
