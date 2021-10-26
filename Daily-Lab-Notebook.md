@@ -62,14 +62,14 @@ Geoff Suggested the following:
 **Notes/Questions:**
 * How do I choose number of bins for stackup? 
 `BBIFile.stackup(chroms, starts, ends, [bins [, missing [, oob, [, summary]]]]) -> 2D numpy array`
-** --> My understanding: stackup searches the BBIFile, and collects the values from the rows of the BBIFile that fit between the regions specified by `chroms, starts, ends`. So, if I do not specify number of bins, bins=length of [chroms,starts,ends] ?
-** --> Would I want these bins to be different for any reason?
-** --> from README: "Summary querying is supported by specifying the number of bins for coarsening. The summary statistic can be one of: 'mean', 'min', 'max', 'cov', 'std', 'or 'sum'. (default = 'mean')"
-** --> Maybe should choose 'sum', so summarize all signals from CTCF that fall within the regions of 
+* > My understanding: stackup searches the BBIFile, and collects the values from the rows of the BBIFile that fit between the regions specified by `chroms, starts, ends`. So, if I do not specify number of bins, bins=length of [chroms,starts,ends] ?
+* > Would I want these bins to be different for any reason?
+* > from README: "Summary querying is supported by specifying the number of bins for coarsening. The summary statistic can be one of: 'mean', 'min', 'max', 'cov', 'std', 'or 'sum'. (default = 'mean')"
+* > Maybe should choose 'sum', so summarize all signals from CTCF that fall within the regions of 
 
 **Issues**
 * Trying to run BBIFile.stackup appears to crash the jupyter kernel
-> I was using the length of `closest_RNAseq_TSS_window` as the number of bins when it crashed instantly. Also tried with bins=10, but CARC moving slow in general. I had Kernel Crashed error when trying to read another file, but I think Geoff said it's because it's binary
+** I was using the length of `closest_RNAseq_TSS_window` as the number of bins when it crashed instantly. Also tried with bins=10, but CARC moving slow in general. I had Kernel Crashed error when trying to read another file, but I think Geoff said it's because it's binary
 `f = '/scratch/pokorny/Dixon_2012/GSE35156_GSM862723_hESC_HindIII_HiC.nodup.summary.txt'`
 
 `boundary_regions = pd.read_table(f)`
