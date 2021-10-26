@@ -90,3 +90,9 @@ Geoff Suggested the following:
 ### Tutorial: 
 
 https://colab.research.google.com/drive/17E4h5aAOioh5DiTo7MZg4hpL6Z_0FyWr#scrollTo=qVh9frJDgVQ-
+
+## 10.27.21
+
+**Todo**
+* Read https://www.nature.com/articles/s41588-018-0295-5
+* Maybe read https://www.nature.com/articles/s41576-019-0128-0 
