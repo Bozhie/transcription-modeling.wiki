@@ -86,6 +86,26 @@ https://colab.research.google.com/drive/17E4h5aAOioh5DiTo7MZg4hpL6Z_0FyWr#scroll
 
 ## 10.27.21
 
+### Visualizing relationship between CTCF-binding and Differential expression using pandas/bioframe only
+
+**Purpose:** Want to generate a scatter plot to visualize relationship, similar to Luppino Fig. 5(e) log2(fold change) of DEGs versus the distance between their TSS and the center of the nearest domain boundary.
+
+**Jupyter Header: Using only bioframe: Visualize Change of DEGs versus the distance between their TSS and neares CTCF binding site**
+
+**Process/Notes:**
+* Created two dataframes with closest TSS: one from RNA_seq_FPKM, and used the subset of TSS intervals from that mapping to find the closest CTCF-bound in the WT/untagged ChIP-exo reads.
+* * Using untagged because we want to see where the CTCF _usually_ binds, not where it's missing
+* After mapping closest CTCF bound to TSS of RNA_seq reads (also determined by bioframe.closest()), saw that multiple CTCF reads were being mapped to each TSS. Used bioframe clustering to group by each unique TSS, and took average of these. Called `avgDist`.
+* * Note: could also maybe take the min() instead of avg()
+* Merged `twoDay_RNAseq_change_TSSannt` and `avgDist` with an inner join on the TSS coordinates, then scatter plot :D 
+
+
+**Next Steps:**
+* Can do similar analysis varying the time-points (after x days of auxin-induced) to see how this changes over time.
+* Could overlay the ChIP-exo data from the dCTCF auxin-treated set on top of this data, see if whether the gene expression is affected is correlated with the loss in signal from CTCF
+* For quantification, may want to use the ChIPexo_density / the bigwig data instead ?
+
 **Todo**
 * Read https://www.nature.com/articles/s41588-018-0295-5
 * Maybe read https://www.nature.com/articles/s41576-019-0128-0 
+* compare differential expression using RNA-seq data responding to other 
