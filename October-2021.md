@@ -72,7 +72,11 @@ Geoff Suggested the following:
 `boundary_regions = pd.read_table(f)`
 `boundary_regions[0:10]`
 
-### Recreating Fig 6c-e / searching for signal across other parameters
+### Added section: Using only bioframe: Visualize Change of DEGs versus the distance between their TSS and nearest CTCF binding site
+
+**Abandoning bbi, trying to still see some relationships**
+
+
 
 ### Tutorial: 
 
