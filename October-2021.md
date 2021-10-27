@@ -66,15 +66,17 @@ Geoff Suggested the following:
 
 **Issues**
 * Trying to run BBIFile.stackup appears to crash the jupyter kernel
-* * I was using the length of `closest_RNAseq_TSS_window` as the number of bins when it crashed instantly. Also tried with bins=10, but CARC moving slow in general. I had Kernel Crashed error when trying to read another file, but I think Geoff said it's because it's binary
+* * I was using the length of `closest_RNAseq_TSS_window` as the number of bins when it crashed instantly.
+* * Also tried with bins=10, got `ValueError: Start exceeds the chromosome length, 159599783.`
+* * Note: I had Kernel Crashed error when trying to read another file, but I think Geoff said it's because it's binary
 `f = '/scratch/pokorny/Dixon_2012/GSE35156_GSM862723_hESC_HindIII_HiC.nodup.summary.txt'`
 
 `boundary_regions = pd.read_table(f)`
 `boundary_regions[0:10]`
 
-### Added section: Using only bioframe: Visualize Change of DEGs versus the distance between their TSS and nearest CTCF binding site
-
-**Abandoning bbi, trying to still see some relationships**
+**Next Steps**
+* Added section: Using only bioframe: Visualize Change of DEGs versus the distance between their TSS and nearest CTCF binding site
+* Abandoning bbi for now until I can get more insight on it, going to try to generate some other relationships since I've been stuck on this one data set for a while
 
 
 
