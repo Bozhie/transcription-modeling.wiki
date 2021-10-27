@@ -98,7 +98,13 @@ https://colab.research.google.com/drive/17E4h5aAOioh5DiTo7MZg4hpL6Z_0FyWr#scroll
 * After mapping closest CTCF bound to TSS of RNA_seq reads (also determined by bioframe.closest()), saw that multiple CTCF reads were being mapped to each TSS. Used bioframe clustering to group by each unique TSS, and took average of these. Called `avgDist`.
 * * Note: could also maybe take the min() instead of avg()
 * Merged `twoDay_RNAseq_change_TSSannt` and `avgDist` with an inner join on the TSS coordinates, then scatter plot :D 
-[[images/CTCF-bound_TSS_vs_dFPKM_2_days_auxin_dCTCF.png]]
+[[files/images/CTCF-bound_TSS_vs_dFPKM_2_days_auxin_dCTCF.png]]
+
+**Editing wiki/adding images**
+* Cloned wiki repo to be able to add images and save output files to wiki page directly, then reference
+* * issue: image does not appear?
+* Also tried adding a `files/` directory to store output files, images, data produced from this project
+* * saving  `CTCF-bound_TSS_vs_dFPKM_2_days_auxin_dCTCF.png` does not seem to display in github? Maybe I'm not exporting right, look at jupyter notebook if you want it
 
 **Next Steps:**
 * Can do similar analysis varying the time-points (after x days of auxin-induced) to see how this changes over time.
