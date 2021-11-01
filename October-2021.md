@@ -115,3 +115,19 @@ https://colab.research.google.com/drive/17E4h5aAOioh5DiTo7MZg4hpL6Z_0FyWr#scroll
 * Read https://www.nature.com/articles/s41588-018-0295-5
 * Maybe read https://www.nature.com/articles/s41576-019-0128-0 
 * compare differential expression using RNA-seq data responding to other 
+
+## 10.29.21
+
+### Fixing TSS annotations to use mm9
+
+**Purpose:** Elphege et al 2017 used mm9 (mouse) genome build to assess TSS locations, and for all of their alignments. I had downloaded human genome annotations (hg38) from refTSS 
+
+**Process/Notes:**
+* Re-read paper that describes how dataset refTSS was generated https://www.sciencedirect.com/science/article/pii/S0022283619302530#t0005
+   * Data set appears to have mm10 only, they did a conversion of all mm9 annotations into mm10
+      * raw data files here: http://reftss.clst.riken.jp/datafiles/
+   * What might be nice about this dataset is that it combines annotations from multiple sources (FANTOM5 promoter atlas, ENCODE RAMPAGE, EPDnew, DBTSS) 
+   * Might instead either follow their method for adding annotations (using just one of the data sources) or look into other methods
+* From Elphege "mm9 RefSeq was used as reference gene set and adapters were trimmed", will try to use RefSeq
+* Found a cool collection of tutorials/tools, most are python-compatible (a good resource): https://hemtools.readthedocs.io/en/latest/index.html 
+* Downloaded RefSeq mm9 genome (all files (here)[https://hgdownload.soe.ucsc.edu/goldenPath/mm9/bigZips/] )
