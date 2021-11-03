@@ -130,7 +130,7 @@ https://colab.research.google.com/drive/17E4h5aAOioh5DiTo7MZg4hpL6Z_0FyWr#scroll
    * Might instead either follow their method for adding annotations (using just one of the data sources) or look into other methods
 * Getting mm9 files
    * From Elphege "mm9 RefSeq was used as reference gene set and adapters were trimmed", will try to use RefSeq
-   * Downloaded RefSeq mm9 genome ([all these files](https://hgdownload.soe.ucsc.edu/goldenPath/mm9/bigZips/) )
+   * Downloaded RefSeq mm9 genome ([all these files](https://hgdownload.soe.ucsc.edu/goldenPath/mm9/bigZips/) [these ones have intervals](https://hgdownload.soe.ucsc.edu/goldenPath/mm9/bigZips/genes/))
    * Also downloaded ucsc [GFF and GTF Files](https://genome.ucsc.edu/FAQ/FAQformat.html#format4) (I think these intervals might be easier to work with, instead of actual nucleotide seqs)
 * Found a cool collection of tutorials/tools, most are python-compatible (a good resource): https://hemtools.readthedocs.io/en/latest/index.html 
 * Building TSS out of mm9 genome file downloads
