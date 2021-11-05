@@ -75,3 +75,4 @@
    * removing chromosome X, looks like it's small enough that this issue could be coming from it? https://www.ncbi.nlm.nih.gov/grc/mouse/data
 * filter out any TSS that are not within this region
    * probably points to some other issue, or something I'm not understanding so we should keep note of this! 
+* Going back and attempting to run pybbi on full set of TSS from refseq (just to see if my matching of TSS to RNAseq is where these values become confused)
