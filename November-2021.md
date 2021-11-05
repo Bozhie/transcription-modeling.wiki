@@ -35,3 +35,43 @@
    * Tried to download [GSE106886_RAW.tar](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE106886) from Rao_2017, seems to be a huge file and tar -xv but lost remote connection while waiting.
    * Submitting unzip as a job (id: Submitted batch job 6543562)
 
+## Meeting with Geoff
+
+**Goals for EOW:**
+* Check if cleaning up TSS windows by removing anything with '_random' chrom location helps
+* Continue trying to run kallisto/sleuth -- minimally, get a good RNAseq dataset downloaded
+   * Rao_2017 nascient PROseq data might not be the best/easiest dataset to work with here
+   * Where is raw RNAseq from Elphege et al? 
+
+**Notes:**
+* Look into SRA downloads to retrieve RNAseq data. Also, Liu et al might be a good place to turn
+* some tools for downloading sras: https://github.com/saketkc/pysradb , e.g. https://colab.research.google.com/github/saketkc/pysradb/blob/master/notebooks/02.Commandline_download.ipynb 
+* https://github.com/ncbi/sra-tools 
+* a nice command for seeing cluster usage: /project/qcb_640/local/bin/clstat 
+( you can add an alias in your bashrc )
+* place to download some kallisto indexes https://github.com/pachterlab/kallisto-transcriptome-indices 
+
+## TSS Buckets / Visualization
+
+**Steps/Notes:**
+* new TSS buckets after RefSeqTranscript clean-up worked! Tested with a subset (~100, 1000 TSS windows)
+* Figured out good visualization settings with imshow()
+
+**Next Steps:**
+* Put it all together, get TSSwindows for only the expressed transcripts, ordered by transript's FPKM
+* Map both CTCF-TSS binding and FPKM levels together on same y-axis
+
+#11.04.2021
+
+## TSS and FPKM heatmap TOGETHER 👯 
+
+**Notes/Steps:**
+* Building TSS buckets for RNA-seq data, ordered by delta FPKM
+* Mapped TSS locations from refTranscripts onto RNAseq FPKM dataframe (annotated file from Elphege supp. excel) using the gene name
+* Strange: not all gene names in RNAseq data were present in RefSeq set. 
+   * For now, just going to clean them out (less than 2%). 
+   * hopefully building our own DE gene RNAseq set will eliminate this issue? So that we are all using the same set of unique identifiers/references end-end of pipeline
+* Again received chrom index out of bounds error
+   * removing chromosome X, looks like it's small enough that this issue could be coming from it? https://www.ncbi.nlm.nih.gov/grc/mouse/data
+* filter out any TSS that are not within this region
+   * probably points to some other issue, or something I'm not understanding so we should keep note of this! 
