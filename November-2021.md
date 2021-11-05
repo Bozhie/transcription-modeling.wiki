@@ -77,7 +77,7 @@
    * probably points to some other issue, or something I'm not understanding so we should keep note of this! 
 * Going back and attempting to run pybbi on full set of TSS from refseq (just to see if my matching of TSS to RNAseq is where these values become confused)
 
-` 
+``` 
 
 Ran full set of intervals to do bbi stackup (under header: Getting closest TSS to regions bound by CTCF)
 
@@ -87,4 +87,4 @@ Why are these different dimensions??
 input: (refTSSwindow.size) --> 131931
 output: (matrix.shape) --> (43977, 20)
 
-`
+```
