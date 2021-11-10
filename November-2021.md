@@ -61,7 +61,7 @@
 * Put it all together, get TSSwindows for only the expressed transcripts, ordered by transript's FPKM
 * Map both CTCF-TSS binding and FPKM levels together on same y-axis
 
-#11.04.2021
+# 11.04.2021
 
 ## TSS and FPKM heatmap TOGETHER 👯 
 
@@ -89,7 +89,7 @@ output: (matrix.shape) --> (43977, 20)
 
 ```
 
-#11.05.2021
+# 11.05.2021
 
 ## Download and storage for SRA files
 
