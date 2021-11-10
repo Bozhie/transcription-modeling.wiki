@@ -88,3 +88,20 @@ input: (refTSSwindow.size) --> 131931
 output: (matrix.shape) --> (43977, 20)
 
 ```
+
+#11.05.2021
+
+## Download and storage for SRA files
+
+**References:**
+* overview: https://www.ncbi.nlm.nih.gov/sra/docs/sradownload/
+* downloading sra tools to download directly for ncbi: https://github.com/ncbi/sra-tools/wiki/
+* Other option is cloud delivery, might be an option to look into later [GCP - google cloud](https://www.ncbi.nlm.nih.gov/Traces/cloud-delivery/)
+
+**Steps**
+* Downloaded SRA files for Wapl set at 0h, 6h, 24h, 48h, 96h ( Wapl-C20_Xh_RNA_rep2; Mus musculus; RNA-Seq )
+   * ncbi group acc: SRP216929; each acc: SRX9106184, SRX9106186, SRX9106188, SRX9106190, SRX9106192
+
+**Next Steps:** 
+* Look into package manager, options to download all SRA files (compare w
+* Try kallisto!
