@@ -125,3 +125,13 @@ kallistoquant4.job --> output4, from kallisto.job4 = JOBID 6629286
 kallistoquant5.job --> output5, from kallisto.job5 = JOBID 6629287, activated biovenv         
 
 **Results**
+
+11.11.2021
+
+## Todo:
+
+* read paper/tutorial: https://colab.research.google.com/drive/17E4h5aAOioh5DiTo7MZg4hpL6Z_0FyWr#scrollTo=qVh9frJDgVQ- 
+* look into indexing / reading
+   * https://arxiv.org/pdf/1506.05101.pdf
+   * 
+   * knowledge graphs 
