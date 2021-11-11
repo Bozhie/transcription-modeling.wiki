@@ -105,3 +105,23 @@ output: (matrix.shape) --> (43977, 20)
 **Next Steps:** 
 * Look into package manager, options to download all SRA files (compare w
 * Try kallisto!
+
+11.10.2021
+
+## Trying Kallisto
+
+**Downloads/Prep/Resources**
+* In kallisto FAQs: "Transcriptome fasta files for model organisms can be downloaded from the Ensembl database. We recommend using cDNA fasta, specifically the *.cdna.all.fa.gz files. kallisto can build indices directly from gzipped files." 
+* Downloaded transcriptomes for multiple mouse transcriptomes into dir `/scratch/pokorny/kallisto_resources/ensembl_cdna`
+ by navigating [ensembl ftp downloads](http://ftp.ensembl.org/pub/)
+   * GRCm39 is most up-to-date mus musculus genome assembly, downloaded file: `Mus_musculus.GRCm39.cdna.all.fa.gz`
+   * mm10 = GRCm38, file: `Mus_musculus.GRCm38.cdna.all.fa.gz`
+   * mm9 = NCBIM37 = GRCm37, file: `Mus_musculus.NCBIM37.65.cdna.all.fa.gz`
+
+**Steps**
+* Submitting as jobs, and also tried on personal computer
+
+kallistoquant4.job --> output4, from kallisto.job4 = JOBID 6629286 
+kallistoquant5.job --> output5, from kallisto.job5 = JOBID 6629287, activated biovenv         
+
+**Results**
