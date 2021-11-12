@@ -126,7 +126,7 @@ kallistoquant5.job --> output5, from kallisto.job5 = JOBID 6629287, activated bi
 
 **Results**
 
-11.11.2021
+# 11.11.2021
 
 ## Todo:
 
@@ -136,3 +136,19 @@ kallistoquant5.job --> output5, from kallisto.job5 = JOBID 6629287, activated bi
    * 
    * knowledge graphs 
       * neo4j, cypher
+
+
+# 11.12.2021
+
+**Steps:**
+
+* Made new jupyter notebook for easier organization
+* Generated Fig 6.a heatmap (did not do clustering, maybe later?)
+* using bioframe overlap function, mapping RefSeq transcripts to RNAseq data
+* filter by: distance, greatest amount of coverage -- choose only one refseq
+
+**Todo:**
+* redo stack-up, with all 4 of the auxin conditions
+* remove "unchanged" RNAseqs, only include those with large deltas
+ --> maybe should have just done that with orig. data in orig. notebook but we've come too far now
+* Do same analysis with sleuth results!
