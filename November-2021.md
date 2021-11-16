@@ -152,3 +152,21 @@ kallistoquant5.job --> output5, from kallisto.job5 = JOBID 6629287, activated bi
 * remove "unchanged" RNAseqs, only include those with large deltas
  --> maybe should have just done that with orig. data in orig. notebook but we've come too far now
 * Do same analysis with sleuth results!
+
+
+# 11.15.2021
+
+## Figure 6(b) Fixed
+
+**Overview:** Started a new notebook to approach figure 6, starting with mapping TSS from the beginning. The goal here is to build it more cleanly, and make functions so that can do the analysis across multiple sets of data.
+
+**Notebook Name:** Elphege_2017_Fig6.
+
+**Steps/Notes:**
+* Noticed issues with trying to take log of delta
+   * At first, delta was calculated as the difference between the auxin-treated RNA-seq FPKM and the untreated). Can't take log of negative numbers. 
+   * Also tried defining delta as (x_treated - x_original) / x_original. 
+       * this gave negative change as very small decimals. I was trying to take log of that and it was essentially deleting all down-regulated transcripts.
+   * FIXED: took log10change from the beginning: log10(x_treated/x_original). Use this normalized value to compare/sort the change in expression.
+* Put into a couple of 
+* We have figures! 
