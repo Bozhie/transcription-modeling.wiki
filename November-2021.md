@@ -170,3 +170,7 @@ kallistoquant5.job --> output5, from kallisto.job5 = JOBID 6629287, activated bi
    * FIXED: took log10change from the beginning: log10(x_treated/x_original). Use this normalized value to compare/sort the change in expression.
 * Put into a couple of 
 * We have figures! 
+
+**Questions:**
+- what is n in Fig 6(b)? I wasn't able to re-do that
+- cutoff=0.1 seems best to me. Is there a way to choose a cutoff other than visualization?
