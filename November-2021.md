@@ -174,3 +174,13 @@ kallistoquant5.job --> output5, from kallisto.job5 = JOBID 6629287, activated bi
 **Questions:**
 - what is n in Fig 6(b)? I wasn't able to re-do that
 - cutoff=0.1 seems best to me. Is there a way to choose a cutoff other than visualization?
+
+
+# 11.16.2021
+
+* Finished Fig 6
+* Meeting with Geoff
+
+# 11.17.2021
+
+https://learning.cyverse.org/projects/kallisto_tutorial/en/latest/step3.html
