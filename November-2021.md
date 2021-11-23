@@ -184,3 +184,30 @@ kallistoquant5.job --> output5, from kallisto.job5 = JOBID 6629287, activated bi
 # 11.17.2021
 
 https://learning.cyverse.org/projects/kallisto_tutorial/en/latest/step3.html
+
+
+# 11.23.2021
+
+## Working on downloading RNA-seq files from Elphege
+
+**Purpose:** Want to get RNA-seq files from Elphege_2017 to run through kallisto, sleuth pipeline and have a standard format for processing. Would be good to establish a pipeline for processing RNA-seq data for differential expression analysis.
+
+**Process:**
+* Trying to use package manager: pysradb
+   * downloaded all files from project to `/scratch/pokorny/Elphege_2017/SRP106652/pysradb_downloads/SRP106652/`
+      * Issue: this is EVERYTHING - mixture of fastq, Hi-C data, etc all with files in .sra format. 
+
+
+**Better Process:**
+* Use Entrez search with project number and rna-seq to download only the rna-sequencing data
+   * have some way to verify whether paired-end or not for kallisto input
+
+
+todo:
+- use SraAccList.txt to download only RNA-seq datasets
+- feed all files from that into slurm job:
+`fastq-dump -N 7164180 -X 14328358 -O /tmp/pfd_qtpv_w_r/1 --split-files --gzip {SRR5517500.sra_files_list}`
+- kallisto for all these output files (also in slurm job?)
+- look into https://github.com/snakemake-workflows/rna-seq-kallisto-sleuth 
+   - does this have what we need?
+   - maybe use this and input entire directory of .sra / fastq files. I think you just run the snakeFile in the directory with the needed files??
