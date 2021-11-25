@@ -211,3 +211,18 @@ todo:
 - look into https://github.com/snakemake-workflows/rna-seq-kallisto-sleuth 
    - does this have what we need?
    - maybe use this and input entire directory of .sra / fastq files. I think you just run the snakeFile in the directory with the needed files??
+
+
+#12.24.2021
+
+## Still downloading and running rna-seq and kallisto for Elphege et. al
+
+
+* I'm downloading metadata and downloaded the list of files manually (in SraAccList.txt)
+   * Entrez search might be a good tool if we want to automate this --> https://www.ncbi.nlm.nih.gov/books/NBK179288/ 
+* Todo: need to parse the 'condition' out of 'Experiment Title' column in `metadata/sra_run_summary.csv`
+
+
+**Useful resources:**
+* For using loading a conda environment for carc job submissions: https://www.carc.usc.edu/user-information/user-guides/software-and-programming/anaconda 
+* Sleuth tutorial is a little more helpful than the one on their website: https://github.com/Kapeel/Sleuth-tutorial-iPlant
