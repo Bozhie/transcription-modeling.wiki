@@ -226,8 +226,10 @@ todo:
 **Useful resources:**
 * For using loading a conda environment for carc job submissions: https://www.carc.usc.edu/user-information/user-guides/software-and-programming/anaconda 
 * Sleuth tutorial is a little more helpful than the one on their website: https://github.com/Kapeel/Sleuth-tutorial-iPlant
+* querying ncbi API for SRA files using python: https://bootstrappers.umassmed.edu/guides/main/python_get_sra_run_ids.html 
 
 
 todo:
 
 * watch: https://www.youtube.com/watch?v=tLbXl2x6nxY 
+
