@@ -24,3 +24,6 @@ Todo:
 2.  generate sleuth models for comparison of time=0 to different time points for both WT and condition 
 
 3. how to compare WT vs dCTCF?
+
+
+mySQL query to download RefSeq transcripts (used for mapping of RNAseq data) to the ensembl cDNA sequences
