@@ -1,9 +1,9 @@
 # January Wiki
 
 
-## 12.14.22
+# 12.14.22
 
-Getting familiar
+## Getting familiar
  - looking into options for downloading EMSEMBL--> RefSeq
    - emsembl perl API
    - most promising (for me): access SQL db directly: https://www.biostars.org/p/106470/ 
@@ -43,3 +43,16 @@ next steps:
    - what did the orig. paper do? what are tpms vs rpkm? can we create a similar sort of mapping?
  - move stuff to shared folder finally!
    - probably move the sql downloaded files into shared folder too. Or, maybe since these can be pulled so easily it doesn't matter? Maybe better in scratch
+
+# 12.18.2022
+
+## Mapping DE Analysis by genes
+
+**Goal:** Perform some analysis of the RNAseq data that was mapped to transcripts by kallisto. Particularly: 1. collect the transcripts into genes to get Expression values by-gene 2. compare with results from Nora analysis (i.e. FPKM in table 11 vs TPM), are these both by genes? 3. Compare differential expression for WT vs dCTCF using sleuth
+
+**Process/Notes:**
+ - Using mySQL Interface for ensembl is pretty straight-forward:
+   - schema for entire database documented: https://m.ensembl.org/info/docs/api/core/core_schema.html
+   - .sql files with queries found in: `/scratch/pokorny/ensembl_queries_downloads/`
+   - run file with command: `$  mysql -u anonymous -h ensembldb.ensembl.org < ensembl_gene_transcript.sql | sed 's/\t/,/g' > mm9_transcripts_gene.csv`
+ - 
