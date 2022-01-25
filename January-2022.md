@@ -73,6 +73,7 @@ read: https://shiny.york.ac.uk/bioltf/gene_expression_course/day3/day3.Rmd#secti
 - perform simplest wald test for auxin treatments compared to CTCF_untreated. export relevant data to compare
 - add gene aggregations
 
+## commit "sleuth running basic WT against correct base case, and building full summary in df"
 ## so far:
 --> successfully mapped new kallisto reads --> switch to using those
 --> wald test and building a mega-df is ~complete for simplest case
