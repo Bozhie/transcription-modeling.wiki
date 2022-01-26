@@ -82,3 +82,8 @@ need still:
 - add gene aggregation. Do simple comparisons
 - add significant or not? or can do this in python/pandas more easily probably
 - switch to mm9.
+
+
+FOUND THIS: http://www.informatics.jax.org/downloads/reports/MRK_ENSEMBL.rpt 
+--> noticed the names were weird, ncbi isn't really the source of gene names for this, but MRK is.
+- was able to download the MRK acc #, but may need yet another relationship to get everything in one place
