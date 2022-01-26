@@ -87,3 +87,11 @@ need still:
 FOUND THIS: http://www.informatics.jax.org/downloads/reports/MRK_ENSEMBL.rpt 
 --> noticed the names were weird, ncbi isn't really the source of gene names for this, but MRK is.
 - was able to download the MRK acc #, but may need yet another relationship to get everything in one place
+
+
+next:
+
+- WT for each condition - download gene aggregation as a .csv for each
+--> can map the MKG (mouse genome annot) before downloading if want/if easy
+- in pandas, join all on WTs on transcription id (or --> just keep as separate tables?)
+- also add the MKG to the elphege supp. table 11
