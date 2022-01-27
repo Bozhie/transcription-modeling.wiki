@@ -95,3 +95,33 @@ next:
 --> can map the MKG (mouse genome annot) before downloading if want/if easy
 - in pandas, join all on WTs on transcription id (or --> just keep as separate tables?)
 - also add the MKG to the elphege supp. table 11
+
+# 12.27.2022
+
+## Fixing gene-transcription mapping downloads
+
+Found many blank entries in 
+
+* successfully used biomart to download, but still appears to be many blank entries for the MGI symbol
+`
+library(biomaRt)
+
+# for mm9 -- use ensembl version 54 / mmusculus genome NCBI37
+mm9mart = useEnsembl(biomart="ensembl", version=54, dataset="mmusculus_gene_ensembl")
+
+t2g <- getBM(attributes = c("ensembl_transcript_id",
+"ensembl_gene_id",
+"mgi_id"),
+  mart = mm9mart)
+
+> dim(t2g)
+
+50179
+
+> dim(t2g[which(t2g$mgi_symbol != ""),])
+38921
+`
+** Looking at source kallisto file used to build index
+--> 88366 transcripts are being mapped
+
+* proceeding with this biomart version for now, since it seems to be standard procedure
