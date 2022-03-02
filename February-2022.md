@@ -25,4 +25,22 @@
 	- spot-checking to compare the tags for mouse genes with duplicated transcripts, it seems like this method is okay, unless we want to 1. figure out perl API (which I'm not sure it would work) or 2. consider 
 	- for the genes with a lot of isoforms, the tags usually have multiple (2-3) possible dominant transcripts, so doesn't specify the "best". At this resolution, choosing one of these three seems okay.
 
+=====
 
+# Notes to fill in
+
+### 
+- add link to google doc
+- how do I run kallisto/sleuth
+- 
+
+resources to add:
+
+- resources for choosing ensembl type
+- bioconductor/biomaRt walkthroughs -- details for choosing archived ensembl files
+- cool resource with theory: "PH525x series - Biomedical Data Science" http://genomicsclass.github.io/book/
+- DESeq2 vignette https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html#interactions
+
+
+
+### looking forward 
