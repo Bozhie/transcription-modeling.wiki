@@ -43,6 +43,9 @@ resources to add:
 - https://r4ds.had.co.nz/index.html
 - snakemake file
 
+- understanding wald test vs LRT: https://stats.oarc.ucla.edu/other/mult-pkg/faq/general/faqhow-are-the-likelihood-ratio-wald-and-lagrange-multiplier-score-tests-different-andor-similar/
 
 
 ### looking forward 
+- add notes from command-line scripts / using snakemake
+   - how do I get the standard deviation of fragment length?
