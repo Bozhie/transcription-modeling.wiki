@@ -38,9 +38,9 @@ resources to add:
 
 - resources for choosing ensembl type
 - bioconductor/biomaRt walkthroughs -- details for choosing archived ensembl files
-- cool resource with theory: "PH525x series - Biomedical Data Science" http://genomicsclass.github.io/book/
+- cool resource with theory: "PH525x series - Biomedical Data Science" http://genomicsclass.github.io/book/ and http://rafalab.github.io/pages/harvardx.html 
 - DESeq2 vignette https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html#interactions
-- https://r4ds.had.co.nz/index.html
+- R for data science https://r4ds.had.co.nz/index.html
 - snakemake file
 
 - understanding wald test vs LRT: https://stats.oarc.ucla.edu/other/mult-pkg/faq/general/faqhow-are-the-likelihood-ratio-wald-and-lagrange-multiplier-score-tests-different-andor-similar/
