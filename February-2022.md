@@ -40,6 +40,8 @@ resources to add:
 - bioconductor/biomaRt walkthroughs -- details for choosing archived ensembl files
 - cool resource with theory: "PH525x series - Biomedical Data Science" http://genomicsclass.github.io/book/
 - DESeq2 vignette https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html#interactions
+- https://r4ds.had.co.nz/index.html
+- snakemake file
 
 
 
