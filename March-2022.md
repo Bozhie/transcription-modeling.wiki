@@ -27,6 +27,7 @@ FASTQ EA18.1 untreated and 24h
    * idea/note: if snakemake is not the right tool, or even if it is, this full step could probably be accomplished with a combo of python scripting and bash scripting. Using the sample.csv file format in the specs for the snakemake/config.yml 
    * instead, did concatenation manually first then ran job: `/project/fudenber_735/collaborations/karissa_2022/RNAseq-mapped/kallistoquant-all.job`
 * In meeting, karissa was talking about cleanup steps prior to her workflow with STAR. It looks like it's probably unnecessary with modern aligners for our purpose: https://dnatech.genomecenter.ucdavis.edu/faqs/when-should-i-trim-my-illumina-reads-and-how-should-i-do-it/
+   * is generating .bigwigs the genome annotation? : "However, if the data are used for variant analyses, genome annotation or genome or transcriptome assembly purposes, we recommend read trimming, including both, adapter and quality trimming."
 * Mapped to transcriptome with kallisto, manually/like last time
    * note: options to generate .bams if we supply .gtf file. I can try this (not sure if this is sufficient for Karissa/Elphege, or if they need full bigwigs)
 * DESeq2 for DEGs, using ~condition 
