@@ -44,7 +44,9 @@ FASTQ EA18.1 untreated and 24h
 
 ## Choosing corresponding downloads for genome annotations
 
-**Purpose:** 
+**Purpose:** Finding the older releases that are most accurate (typically, most up-to-date/newest release that contains the genome for the species of interest) is not always 
+
+![The releases on this main page have content](https://user-images.githubusercontent.com/20035750/159611525-c18942a8-0c0a-4ca9-b8b2-2919465cda54.png)
 
 **Notes:**
 * All archived files from ensembl databases available via FTP: 
