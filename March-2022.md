@@ -32,3 +32,10 @@ FASTQ EA18.1 untreated and 24h
    * note: options to generate .bams if we supply .gtf file. I can try this (not sure if this is sufficient for Karissa/Elphege, or if they need full bigwigs)
 * DESeq2 for DEGs, using ~condition 
 * Re-generated DEGs for dCTCF by using the transcripts mapped to mm10 instead, so that these two datasets are more directly comparable
+
+
+# 3.22.22
+
+## Comparing Abundances of DE Genes in dNipBl
+
+**Overview/Goal:** Digging a little into Karissa's RNAseq method, and comparing STAR results and abundances with kallisto. Also, doing some quick DE Analysis for 24 hour time mark.
