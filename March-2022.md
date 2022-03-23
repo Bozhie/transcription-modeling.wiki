@@ -39,3 +39,20 @@ FASTQ EA18.1 untreated and 24h
 ## Comparing Abundances of DE Genes in dNipBl
 
 **Overview/Goal:** Digging a little into Karissa's RNAseq method, and comparing STAR results and abundances with kallisto. Also, doing some quick DE Analysis for 24 hour time mark.
+
+
+
+## Choosing corresponding downloads for genome annotations
+
+**Purpose:** 
+
+**Notes:**
+* All archived files from ensembl databases available via FTP: 
+* This page lists the  https://m.ensembl.org/info/website/archives/index.html
+* Moving forward, using:
+  | genome | genome assembly |  ensembl release | release date | GENCODE version |
+  |--------|------------|-----------------|--------------|-----------------|
+  | mm9    | NCBI37     | 54              |  May 2009     |     N/A        |
+  | mm10   | GRCm38.p6     | 102             | Nov 2020      |   M23         |
+  | GRCm39  |   GRCm39      |       105       |     (Dec 2021)     |   M27        |
+  
