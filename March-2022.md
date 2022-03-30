@@ -58,3 +58,13 @@ FASTQ EA18.1 untreated and 24h
   | mm10   | GRCm38.p6     | 102             | Nov 2020      |   M23         |
   | GRCm39  |   GRCm39      |       105       |     (Dec 2021)     |   M27        |
   
+
+## 3.29.22
+
+# Major updates:
+
+(put summary of git pushes)
+
+# enhancer liftover
+* using: https://github.com/agshumate/Liftoff
+* first, translated enhancer data from elphege using: BED-to-GFF on https://usegalaxy.org/
